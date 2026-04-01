@@ -1,0 +1,132 @@
+body {
+    color: #ffffff;
+    background: url(../images/bgd1.jpg) no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Roboto Mono", monospace;
+    line-height: 1.4;
+    padding: 32px 24px;
+    opacity: 0.95;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+    position: relative;
+    z-index: 999;
+}
+
+.header h1 {
+    margin-bottom: 16px;
+    font-size: 48px;
+    color: #28d6d3;
+    text-shadow: 0px 0px 10px rgb(17, 239, 220);
+}
+
+.header img {
+    max-width: 280px;
+}
+
+.subtitle {
+    color: #ffffff;
+    font-size: 19.2px;
+    max-width: 700px;
+    margin: 0 auto;
+    text-shadow: 0px 0px 8px rgba(255, 255, 255, 0.86);
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 99;
+}
+
+.card {
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 32px;
+    border: 2px solid rgba(255, 255, 255, 0.271);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.card h2 {
+    color: #ffffff;
+    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.86);
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 32px;
+    font-size: 20.8px;
+}
+
+.form-group textarea {
+    background-color: rgba(255, 255, 255, 0.215);
+    color: #ffffff;
+    width: 100%;
+    min-height: 120px;
+    padding: 16px;
+    border: 1px solid #7f7e7e;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #7f7e7e;
+}
+
+.form-group textarea::placeholder {
+    color: #fafafad7;
+}
+
+.form-group .btn-magic {
+    width: 100%;
+    padding: 16px 32px;
+    background: linear-gradient(90deg, #57139b 0%,#a655f7 50%, #00c3ff 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17.6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-group .btn-magic:hover {
+    transform: translateY(-2px);
+}
+
+.preview-card {
+    display: none;
+}
+
+.code-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.code-card {
+    background-color: #21242a;
+    border: 1px solid #ffffff33;
+    border-radius: 16px;
+    padding: 24px;
+    width: 50%;
+}
+
+.code-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.code-block {
+    background-color: #0a0c10;
+    color: #5eead4;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 14px;
+
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
